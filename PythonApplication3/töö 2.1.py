@@ -34,38 +34,68 @@
 #     print("Viga: nimed on valesti sisestatud! Kasuta ainult tähed")
 
 
-try:
-    pikkus=float(input("sisesta pikkus: "))
-    laius=float(input("Sisesta laius: "))
-    pindala=round(pikkus*laius, 2)
-    print(f"Pindala no {pindala}")
-    remont=input("Kas soovid remonti teha? (jah/ei)").lower()
-    if remont=="jah":
-        print("Teeme remonti")
-        try:
-            rm_hind=float(input("Sisesta ruutmeetri hind: "))
-            hind=round(pindala*rm_hind,2)
-            print(f"Põranda vahetamise hind on {hind} €")
-            ise=input("Kas teeb remondi is?(jah/ei)").lower()
-            if ise=="jah":
-                print(f"Põrenda vahetamise hind on saama {hind} €")
-            else:
-                try:
-                    töö_hind=float(input("töö hind: "))
-                    koguhind=round(hind+pindala*töö_hind,2)
-                    print(f"Remondi koguhind koos tööga on {koguhind}")
-                except ValueError:
-                    print("Tööhind on ujukomarv")
+# try:
+#     pikkus=float(input("sisesta pikkus: "))
+#     laius=float(input("Sisesta laius: "))
+#     pindala=round(pikkus*laius, 2)
+#     print(f"Pindala no {pindala}")
+#     remont=input("Kas soovid remonti teha? (jah/ei)").lower()
+#     if remont=="jah":
+#         print("Teeme remonti")
+#         try:
+#             rm_hind=float(input("Sisesta ruutmeetri hind: "))
+#             hind=round(pindala*rm_hind,2)
+#             print(f"Põranda vahetamise hind on {hind} €")
+#             ise=input("Kas teeb remondi is?(jah/ei)").lower()
+#             if ise=="jah":
+#                 print(f"Põrenda vahetamise hind on saama {hind} €")
+#             else:
+#                 try:
+#                     töö_hind=float(input("töö hind: "))
+#                     koguhind=round(hind+pindala*töö_hind,2)
+#                     print(f"Remondi koguhind koos tööga on {koguhind}")
+#                 except ValueError:
+#                     print("Tööhind on ujukomarv")
              
             
 
-        except ValueError:
-            print("Viga: ruutmeetri hind in arv")
+#         except ValueError:
+#             print("Viga: ruutmeetri hind in arv")
+#     else:
+#         print("remonti ei tehta!")
+# except ValueError:
+#     print("viga:kasuta numbreid nikkuse ja laiuse sisestamiseks")
+
+
+# try:
+#     alghind = float(input("Sisesta hind: "))
+#     if alghind >= 700:
+#         hind=alghind*0.3
+#         print(f"hind on {hind}")
+#     elif 0<algind<700:
+#         hind=alghind
+#         print(f"Hind on {hind}")
+#     else:
+#         print("Töötan ainult positiivsete andmetega")
+
+# except ValueError:
+#     print("Oh vaja arv")
+
+
+from random import*
+summa=0
+arve="Toode Kogus Hind Kokku\n"
+valik=input("kas soovid osta piima? (jah/ei):")
+if valik.lower()=="jah":
+    kogus=input("kui palju piima soovid osta (täisarv): ")
+    if kogus.isdigit():
+        kogus=int(kogus)
+        piim_hind=round(uniform(0.5, 3),2)
+        print(f"piima kogusumma on {summa} eurot.")
+        arve+=f"piim {kogus} {piim_hind}€ {kogus*piim_hind}€\n"
     else:
-        print("remonti ei tehta!")
-except ValueError:
-    print("viga:kasuta numbreid nikkuse ja laiuse sisestamiseks")
-
-
+        print("viga: vale hind!")
+    else:
+        print("selge: Piima ei taha")
 
 
