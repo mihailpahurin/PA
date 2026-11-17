@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>da9ec0ca-e6a3-4a59-acb7-4303ca7599df</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>teema2.py</StartupFile>
+    <StartupFile>töö 2.1.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -23,6 +23,7 @@
   <ItemGroup>
     <Compile Include="teema2.py" />
     <Compile Include="teema1.py" />
+    <Compile Include="töö 2.1.py" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in
