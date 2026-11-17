@@ -23,30 +23,28 @@
 
 
 
+x = int(input("Sisesta arv -5 kuni 5: "))
+if x < -5:
+    print("Vähe")
+elif -5 <= x <= 5:
+    print("OK")
+ else:
+    print("Palju")
 
-# x = int(input("Sisesta arv -5 kuni 5: "))
-# if x < -5:
-#     print("Vähe")
-# elif -5 <= x <= 5:
-#     print("OK")
-# else:
-#     print("Palju")
+ try:
+    nimi = input("Sisesta nimi: ")
+         print("Nimi sobib.")
+     vanus = int(input("Vanus: "))
+    if vanus >= 18:
+         juhiluba = input("Kas sul on juhiluba? (jah/ei) ")
+         if juhiluba.lower() == "jah":
+            print("Võid autot juhtida.")
+         else:
+              print("Kõigepealt tee juhiload.")
+        else:
+             print("Oled autojuhtimiseks liiga noor.")
+      else:
+           print("Nimes tohib olla ainult tähti!")
 
-# try:
-#     nimi = input("Sisesta nimi: ")
-#     if nimi.isalpha() 
-#         print("Nimi sobib.")
-#     vanus = int(input("Vanus: "))
-#     if vanus >= 18:
-#         juhiluba = input("Kas sul on juhiluba? (jah/ei) ")
-#         if juhiluba.lower() == "jah":
-#             print("Võid autot juhtida.")
-#          else:
-#               print("Kõigepealt tee juhiload.")
-#        else:
-#             print("Oled autojuhtimiseks liiga noor.")
-#      else:
-#           print("Nimes tohib olla ainult tähti!")
-
-# except ValueError
-#     print("valed andmed. Sisesta täisarv.")
+ except ValueError
+     print("valed andmed. Sisesta täisarv.")
