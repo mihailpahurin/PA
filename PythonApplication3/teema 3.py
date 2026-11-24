@@ -54,6 +54,8 @@ while True:
                 suurim = arv
         print("Positiivseid arve:", kogus)
         print("Suurim arv:", suurim)
+    else:
+        print("vale valik")
 
 
 
