@@ -42,9 +42,9 @@ else:
     print(("Kontrollime Syracuse’i hüpoteesi"))
     print()
     if c % 2 == 0:
-        print("с - Paaris arv. Jagame 2-ga.")
+        print(c," - Paaris arv. Jagame 2-ga.")
     else:
-        print("с - Paaritu arv. Korrutame 3-ga, liidame 1 ja jagame 2-ga.")
+        print(c," - Paaritu arv. Korrutame 3-ga, liidame 1 ja jagame 2-ga.")
     while c != 1:
             if c % 2 == 0:
                     c = c / 2
