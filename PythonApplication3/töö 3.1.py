@@ -125,4 +125,4 @@ while True:
             print(f"Positiivsete arvude arv: {positiivsed}")
             print(f"Nullide arv: {nullid}")
         except ValueError:
-            print("Palun sisestage täisarv.")
+            print("Palun sisestage täisarv.") 
