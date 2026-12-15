@@ -39,13 +39,13 @@ def password_check(parool):
     puuduvad = []
 
     if len(parool) < 8:
-        puuduvad.append("vähemalt 8 märki")
+        puuduvad.append("vÃ¤hemalt 8 mÃ¤rki")
 
     if not any(taht.isdigit() for taht in parool):
         puuduvad.append("number")
 
     if not any(taht.isupper() for taht in parool):
-        puuduvad.append("suur täht")
+        puuduvad.append("suur tÃ¤ht")
 
     return puuduvad
 
